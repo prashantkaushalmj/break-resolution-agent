@@ -1,0 +1,41 @@
+description,true_category
+"Batch sync job failed overnight, resulting in unmatched records across both systems.",System Sync Failure
+"Feed between System A and System B did not run as scheduled, causing stale data in downstream system.",System Sync Failure
+"No matching confirmation on file for this settlement, awaiting custodian response.",Missing Confirmation
+"Feed between System A and System B did not run as scheduled, causing stale data in downstream system.",System Sync Failure
+"Integration connector timeout caused partial data load, break flagged in reconciliation.",System Sync Failure
+"No matching confirmation on file for this settlement, awaiting custodian response.",Missing Confirmation
+"Trade confirmation not yet received from counterparty, break remains open pending response.",Missing Confirmation
+Trade booked in System A on 2026-03-04 but not yet reflected in System B as of reconciliation run.,Timing Difference
+Break appears due to timing gap between trade capture and downstream system update.,Timing Difference
+Quantity in System A (746) does not match System B (3233) for the same trade ID -- likely manual entry error.,Data Entry Error
+"Trade confirmation not yet received from counterparty, break remains open pending response.",Missing Confirmation
+"Currency conversion discrepancy of $1,616 between systems using different FX rate sources.",FX Mismatch
+Position discrepancy following a dividend event not yet applied in one of the two systems.,Corporate Action Mismatch
+"No matching confirmation on file for this settlement, awaiting custodian response.",Missing Confirmation
+"Batch sync job failed overnight, resulting in unmatched records across both systems.",System Sync Failure
+Account ID mismatch between systems suggests a data entry typo during trade capture.,Data Entry Error
+"Feed between System A and System B did not run as scheduled, causing stale data in downstream system.",System Sync Failure
+"Integration connector timeout caused partial data load, break flagged in reconciliation.",System Sync Failure
+"Currency conversion discrepancy of $14,501 between systems using different FX rate sources.",FX Mismatch
+Break flagged due to unconfirmed trade past expected confirmation window.,Missing Confirmation
+Trade booked in System A on 2026-07-08 but not yet reflected in System B as of reconciliation run.,Timing Difference
+"Feed between System A and System B did not run as scheduled, causing stale data in downstream system.",System Sync Failure
+Break appears due to timing gap between trade capture and downstream system update.,Timing Difference
+Position break due to System B lagging System A by one settlement cycle.,Timing Difference
+Quantity in System A (357) does not match System B (2806) for the same trade ID -- likely manual entry error.,Data Entry Error
+"Trade confirmation not yet received from counterparty, break remains open pending response.",Missing Confirmation
+"Batch sync job failed overnight, resulting in unmatched records across both systems.",System Sync Failure
+"Currency conversion discrepancy of $11,913 between systems using different FX rate sources.",FX Mismatch
+Corporate action processing delay caused a temporary quantity mismatch.,Corporate Action Mismatch
+Position break due to System B lagging System A by one settlement cycle.,Timing Difference
+Break flagged due to unconfirmed trade past expected confirmation window.,Missing Confirmation
+Account ID mismatch between systems suggests a data entry typo during trade capture.,Data Entry Error
+Break appears due to timing gap between trade capture and downstream system update.,Timing Difference
+"Currency conversion discrepancy of $2,732 between systems using different FX rate sources.",FX Mismatch
+Quantity in System A (1550) does not match System B (3477) for the same trade ID -- likely manual entry error.,Data Entry Error
+"Integration connector timeout caused partial data load, break flagged in reconciliation.",System Sync Failure
+Break appears due to timing gap between trade capture and downstream system update.,Timing Difference
+"Feed between System A and System B did not run as scheduled, causing stale data in downstream system.",System Sync Failure
+"Batch sync job failed overnight, resulting in unmatched records across both systems.",System Sync Failure
+Position break due to System B lagging System A by one settlement cycle.,Timing Difference
